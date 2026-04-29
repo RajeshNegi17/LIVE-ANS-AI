@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phone Screen Capture</title>
+    <style>
+        body {
+            margin: 0;
+            overflow: hidden;
+            font-family: Arial, sans-serif;
+        }
+        #video {
+            width: 100vw;
+            height: 100vh;
+            object-fit: cover;
+        }
+        #session-display {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: green;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            font-size: 18px;
+            font-weight: bold;
+            z-index: 10;
+        }
+        #status {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(0, 0, 0, 0.7);
+            color: white;
+            text-align: center;
+            padding: 10px;
+            font-size: 16px;
+            z-index: 10;
+        }
+        #canvas {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div id="session-display">Session ID: Loading...</div>
+    <video id="video" autoplay></video>
+    <canvas id="canvas"></canvas>
+    <div id="status">Status: Loading...</div>
+
+    <script src="capture.js"></script>
+</body>
+</html>
